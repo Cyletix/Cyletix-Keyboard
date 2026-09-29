@@ -1,0 +1,14 @@
+{
+  "corpora": [
+    {
+      "name": "chinese",
+      "path": "notebook_content.json",
+      "field": "content_pinyin"
+    },
+    {
+      "name": "english",
+      "path": "arxiv-metadata-oai-snapshot.json",
+      "field": "abstract"
+    }
+  ]
+}

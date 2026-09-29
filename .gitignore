@@ -2,3 +2,11 @@ archive.zip
 arxiv-metadata-oai-snapshot.json
 python_code.json
 python_code2.json
+# Local research corpora, caches and resumable runs
+__pycache__/
+*.pyc
+research/**/runs/
+research/**/data/
+*.npz
+*.tmp
+research/NewGA/**/search.before-live.py

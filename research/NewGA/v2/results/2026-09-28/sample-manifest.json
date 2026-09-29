@@ -1,0 +1,78 @@
+{
+  "version": "cyime-sample-bank-v1.0",
+  "created": "2026-09-28 00:43:48",
+  "window": 64,
+  "seed": 20260928,
+  "split": {
+    "train": 0.7,
+    "validation": 0.2,
+    "test": 0.1
+  },
+  "requested_windows": {
+    "train": 8192,
+    "validation": 4096,
+    "test": 4096
+  },
+  "corpora": {
+    "chinese": {
+      "path": "notebook_content.json",
+      "bytes": 38895611,
+      "mtime_ns": 1724073076000000000,
+      "field": "content_pinyin",
+      "lines": 3249,
+      "unique_docs": 2872,
+      "duplicate_docs": 201,
+      "docs": {
+        "train": 1988,
+        "validation": 589,
+        "test": 295
+      },
+      "chars": {
+        "train": 5683104,
+        "validation": 1747258,
+        "test": 848819
+      },
+      "windows": {
+        "train": 5562866,
+        "validation": 1711959,
+        "test": 830888
+      },
+      "sampled": {
+        "train": 8192,
+        "validation": 4096,
+        "test": 4096
+      }
+    },
+    "english": {
+      "path": "arxiv-metadata-oai-snapshot.json",
+      "bytes": 4185618016,
+      "mtime_ns": 1716980466000000000,
+      "field": "abstract",
+      "lines": 2486206,
+      "unique_docs": 2483892,
+      "duplicate_docs": 2314,
+      "docs": {
+        "train": 1739986,
+        "validation": 495855,
+        "test": 248051
+      },
+      "chars": {
+        "train": 1345752602,
+        "validation": 383426952,
+        "test": 191601458
+      },
+      "windows": {
+        "train": 1236158337,
+        "validation": 352195685,
+        "test": 175978451
+      },
+      "sampled": {
+        "train": 8192,
+        "validation": 4096,
+        "test": 4096
+      }
+    }
+  },
+  "bank_bytes": 785579,
+  "bank_sha256": "e5ce517226da526c5207b8731a9daedf0e66147aaef4aa8e53aa5f9a20a35f12"
+}

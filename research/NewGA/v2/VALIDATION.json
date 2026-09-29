@@ -1,0 +1,15 @@
+{
+  "equivalence_cases": 500,
+  "max_absolute_error": 1.7763568394002505e-15,
+  "unique_exact_layouts_H4": {
+    "semicolon_home": 140076,
+    "semicolon_p": 926
+  },
+  "benchmark_layouts": 400,
+  "reference_seconds": 0.9428268000483513,
+  "statistics_cold_seconds": 0.3459980000043288,
+  "statistics_warm_seconds": 0.03350240003783256,
+  "cold_speedup": 2.724948699231081,
+  "warm_speedup": 28.14206740363869,
+  "note": "Single-process same-layout benchmark; not end-to-end multiprocess search throughput."
+}

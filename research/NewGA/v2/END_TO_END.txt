@@ -1,0 +1,1 @@
+End-to-end verified: exact counts 140076 + 926 complete; imported 321 candidate layouts; heuristic jobs 589 -> 604 on real resume; 218512 evaluations within jobs. Outputs and source/reference model hashes verified.

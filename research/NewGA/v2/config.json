@@ -1,0 +1,68 @@
+{
+  "version": "NewGA-2.0",
+  "keyboard": "desktop eight-finger; physical staggered 30-key grid",
+  "symbol_policy": "comma period slash fixed; compare semicolon original vs physical P",
+  "proficiency": {
+    "index": 1.0,
+    "middle": 0.9,
+    "ring": 0.8,
+    "pinky": 0.6,
+    "thumb": 1.2
+  },
+  "arc": {
+    "control_height_from_bottom": 0.8,
+    "tangential_weight": 1.0,
+    "radial_weight": 3.0,
+    "static_reach_weight": 1.0,
+    "base_press_cost": 1.0,
+    "ratio_note": "All cost coefficients except proficiency are provisional modeling choices, not measured physiology."
+  },
+  "corpus_weights": {
+    "chinese": 0.79,
+    "english": 0.21
+  },
+  "objectives": {
+    "raw_move": 0.3,
+    "ergo_move": 0.3,
+    "posture": 0.1,
+    "same_finger_different_key": 0.15,
+    "same_hand": 0.075,
+    "hand_imbalance": 0.075
+  },
+  "budgets": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16,
+    20,
+    26,
+    27
+  ],
+  "training_windows_per_corpus": 256,
+  "window_warmup": 16,
+  "seed": 20260928,
+  "population": 24,
+  "generations_per_job": 20,
+  "archive_per_budget": 12,
+  "limitations": [
+    "letter-only corpus; punctuation fixed and not scored",
+    "thumb/space/Shift not present",
+    "proficiency and arc are user hypotheses",
+    "no empirical speed claim",
+    "training subset is fixed and validation selects the final candidate"
+  ],
+  "tracks": [
+    "semicolon_home",
+    "semicolon_p"
+  ],
+  "hamming": "all 30 physical positions, including semicolon relocation; separately report changed letters"
+}

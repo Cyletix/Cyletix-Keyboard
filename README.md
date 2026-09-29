@@ -1,3 +1,7 @@
+> **2026-09-29研究更新**：[结果与结论统一入口](research/RESULTS.md) · [NewGA-2运行方法](research/NewGA/v2/README.md) · [八小时结果](research/NewGA/v2/results/2026-09-28/REPORT.md)。下文为历史研究记录，旧效率百分比不能视为当前模型或真人速度结论。
+
+> **项目衔接（2026-09-23）**：本仓库保留 Cyletix-Keyboard 布局研究历史。Android 输入法项目现正式命名为 **CyIME**，当前代码入口为 [Cyletix/Xime](https://github.com/Cyletix/Xime)。历史“效率提升”是模型指标，不代表实际打字速度；实体键盘结论不能直接外推到手机。
+
 # Cyletix 键盘布局优化项目
 
 ## 项目概述
